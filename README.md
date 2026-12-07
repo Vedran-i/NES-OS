@@ -1,6 +1,6 @@
 # NES OS
 
-![NES OS title](title.png)
+![NES OS title](screenshot.png)
 
 A small "operating system" for the Nintendo Entertainment System, programmed and designed by me in 6502 assembly (2026).
 
